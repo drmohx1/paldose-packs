@@ -1,0 +1,1 @@
+generated packs: renders made by the PALDOSE design lane, each carrying the label صورة توضيحية under the pack. They sit apart from the real photographs at the repo root so nothing has to infer which is which from a flat listing.
