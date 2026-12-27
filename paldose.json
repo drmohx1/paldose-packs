@@ -3,16 +3,16 @@
  "pages_base": "https://drmohx1.github.io/paldose-packs/",
  "counts": {
   "total": 3911,
-  "with_image": 3111,
-  "generated": 754,
-  "held": 30,
+  "with_image": 3125,
+  "generated": 741,
+  "held": 29,
   "wrong_product": 0,
   "zero": 16,
-  "photograph": 1244,
+  "photograph": 1258,
   "official_artwork": 1867,
   "unjudged": 0,
-  "generated_render": 754,
-  "with_generated_render": 754,
+  "generated_render": 741,
+  "with_generated_render": 741,
   "unique_image_files": 3692,
   "rows_sharing_image_bytes": 8,
   "pilula_images": 7,
@@ -6173,20 +6173,20 @@
   {
    "code": "PD-000372",
    "name": "TUSSIBAL HONEY 100 ML",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "empty",
    "reason": "Honey jars and honey packs; no Tussibal bottle. | maker: Jerusalem Pharmaceuticals (JePharm)",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-000372.jpg",
+   "url": "https://drmohx1.github.io/paldose-packs/PD-000372.jpg",
    "watermarked": true,
    "watermark_note": "Only the PalPharm-stamped copy; medjrnl listing has no product photo.",
    "watermark_state": "only a marked copy exists",
-   "group": "generated",
-   "file": "generated/PD-000372.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "group": "01-real-photos/exact-match",
+   "file": "PD-000372.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-000373",
@@ -7321,17 +7321,17 @@
   {
    "code": "PD-000443",
    "name": "ARBOZIDE 160/25 MG",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "empty",
    "reason": "A portrait, an album cover, a watermelon, flowers and a Gari bag; no Arbozide product. | maker: Jerusalem Pharmaceuticals (JePharm)",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-000443.jpg",
-   "group": "generated",
-   "file": "generated/PD-000443.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-000443.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-000443.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-000444",
@@ -17240,33 +17240,33 @@
   {
    "code": "PD-001047",
    "name": "ZITROCIN 500 MG CAP",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "market": "Palestine",
    "market_reject": "foreign-market version of an Arab brand (Mohammed, 2026-12-20 06:11)",
    "reason": "delivered photo is Zitrocin (JePharm) - pack is the Spanish/LatAm market version; Arab brand with another market version; removed on Mohammed's market rule (only an Arab/Palestinian brand sold in another market's version is rejected); prior published state photograph https://drmohx1.github.io/paldose-packs/PD-001047.jpg; file kept at /downloads/final/work/market-reject-files/PD-001047.jpg",
-   "group": "generated",
-   "file": "generated/PD-001047.jpg",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-001047.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "group": "01-real-photos/exact-match",
+   "file": "PD-001047.jpg",
+   "url": "https://drmohx1.github.io/paldose-packs/PD-001047.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-001048",
    "name": "ZITROCIN 250 MG CAP",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "wrong_product",
    "reason": "palpharm.ps lists Zitrocin 500 mg capsules only; no 250 mg capsule pack | rule: brand-strength-form | also reported by another lane: other_maker: Zisrocin (azithromycin 500) and Zitocin packs only; near-names, not promoted. || other_maker: Zisrocin (azithromycin 500) and Zitocin packs only; near-names, not promoted. | palpharm re-match: palpharm.ps carries only Zitrocin 500mg 3 Capsules, a different strength or form from the record, and that photo is already assigned to the code it matches | rule: manufacturer",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-001048.jpg",
-   "group": "generated",
-   "file": "generated/PD-001048.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-001048.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-001048.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-001049",
@@ -17754,16 +17754,18 @@
    "code": "PD-001077",
    "name": "FLU SYRUP",
    "flags": [
-    "generated"
+    "watermarked"
    ],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "other_maker",
    "reason": "Flu relief syrups from other makers located; no JePharm Flu syrup pack found | checked: Yandex image search (query \"FLU Jerusalem Syrup\"), full-size check of the candidates it returned | rule: other_maker | also reported by another lane: empty: Stock photos of people with colds. | channels searched: no usable pack image located on the sources tried | maker: Jerusalem Pharmaceuticals (JePharm)",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-001077.jpg",
-   "group": "generated",
-   "file": "generated/PD-001077.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-001077.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-001077.jpg",
+   "image_kind": "photo",
+   "width": 600,
+   "height": 590
   },
   {
    "code": "PD-001078",
@@ -18241,17 +18243,17 @@
   {
    "code": "PD-001108",
    "name": "ENTOGYL 500 MG TAB",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "other_maker",
    "reason": "Tablet packs from other makers located; no JePharm Entogyl pack found | checked: Yandex image search (query \"ENTOGYL 500 MG Jerusalem Film-coated\"), full-size check of the candidates it returned | rule: other_maker | also reported by another lane: empty: Dog shampoos (Animology) only. | channels searched: no usable pack image located on the sources tried | maker: Jerusalem Pharmaceuticals (JePharm)",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-001108.jpg",
-   "group": "generated",
-   "file": "generated/PD-001108.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-001108.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-001108.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-001109",
@@ -18462,17 +18464,17 @@
   {
    "code": "PD-001122",
    "name": "CANDEPINE 16/5 TAB 30 TAB",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "empty",
    "reason": "Candeggina bleach bottles and a Cannadent bottle. | channels searched: no usable pack image located on the sources tried | maker: Jerusalem Pharmaceuticals (JePharm)",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-001122.jpg",
-   "group": "generated",
-   "file": "generated/PD-001122.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-001122.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-001122.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-001123",
@@ -23602,12 +23604,19 @@
   {
    "code": "PD-001436",
    "name": "PIROX 20 MG CAP",
-   "flags": [],
+   "flags": [
+    "watermarked"
+   ],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "held",
+   "state": "photograph",
    "reason": "placeholder image: pharmjordan serves one Unsplash stock photo on every product page; no pack photo exists",
-   "url": null,
-   "zero_type": "placeholder_image"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-001436.jpg",
+   "zero_type": "placeholder_image",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-001436.jpg",
+   "width": 600,
+   "height": 590,
+   "image_kind": "photo"
   },
   {
    "code": "PD-001437",
@@ -27316,17 +27325,17 @@
   {
    "code": "PD-001662",
    "name": "CANDEPINE 8/5 TAB",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "other_maker",
    "reason": "the only Candepine pack is Candepin cream by a Philippine maker, a different form and maker | rule: other-manufacturer | also reported by another lane: other_maker: | palpharm re-match: palpharm.ps full index (1,349 titles, generic + maker + Arabic maker names) has no listing for this product or its maker | rule: manufacturer",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-001662.jpg",
-   "group": "generated",
-   "file": "generated/PD-001662.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-001662.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-001662.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-001663",
@@ -34402,17 +34411,17 @@
   {
    "code": "PD-002091",
    "name": "LOCID 20 MG 30 CAP",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "other_maker",
    "reason": "Only Russian Locid 20 packs, Locid infusion solution and Losec located; no Jerusalem Locid 20 mg pack found | checked: Yandex image search (query \"LOCID 20 MG Jerusalem Hard\"), full-size check of the candidates it returned | rule: other_maker | channels searched: no usable pack image located on the sources tried | maker: Jerusalem Pharmaceuticals (JePharm)",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-002091.jpg",
-   "group": "generated",
-   "file": "generated/PD-002091.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-002091.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-002091.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-002092",
@@ -37642,17 +37651,17 @@
   {
    "code": "PD-002284",
    "name": "CLAMOXIN 400 MG SUSP 35 ML",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "wrong_product",
    "reason": "palpharm.ps publishes Clamoxin 250 mg dry suspension only; the 400 mg/35 mL pack is not published, and Clamoxin 12H is a Maver product | rule: brand-strength-form | also reported by another lane: other_maker: | palpharm re-match: palpharm.ps carries only Clamoxin 250 mg Dry Suspension, a different strength or form from the record, and that photo is already assigned to the code it matches | rule: manufacturer",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-002284.jpg",
-   "group": "generated",
-   "file": "generated/PD-002284.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-002284.jpg",
+   "group": "01-real-photos/count-difference",
+   "file": "PD-002284.jpg",
+   "image_kind": "photo",
+   "width": 1447,
+   "height": 1600
   },
   {
    "code": "PD-002285",
@@ -39025,17 +39034,17 @@
   {
    "code": "PD-002368",
    "name": "TRUFEN RELAX 20 TAB",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "other_maker",
    "reason": "| also reported by another lane: other_maker: | palpharm re-match: palpharm.ps carries only Trufen Forte Suspension; Trufen Suspension, a different strength or form from the record, and that photo is already assigned to the code it matches | rule: manufacturer",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-002368.jpg",
-   "group": "generated",
-   "file": "generated/PD-002368.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-002368.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-002368.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-002369",
@@ -40469,17 +40478,17 @@
   {
    "code": "PD-002456",
    "name": "CLAMOXIN 1000 BID TABLET",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "other_maker",
    "reason": "| also reported by another lane: other_maker: | palpharm re-match: palpharm.ps carries only Clamoxin 250 mg Dry Suspension, a different strength or form from the record, and that photo is already assigned to the code it matches | rule: manufacturer",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-002456.jpg",
-   "group": "generated",
-   "file": "generated/PD-002456.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-002456.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-002456.jpg",
+   "image_kind": "photo",
+   "width": 1600,
+   "height": 1473
   },
   {
    "code": "PD-002457",
@@ -45402,17 +45411,17 @@
   {
    "code": "PD-002757",
    "name": "ARBOZIDE 80/12.5 MG",
-   "flags": [
-    "generated"
-   ],
+   "flags": [],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
-   "state": "generated",
+   "state": "photograph",
    "zero_type": "empty",
    "reason": "maker: Jerusalem Pharmaceuticals (JePharm)",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-002757.jpg",
-   "group": "generated",
-   "file": "generated/PD-002757.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "url": "https://drmohx1.github.io/paldose-packs/PD-002757.jpg",
+   "group": "01-real-photos/exact-match",
+   "file": "PD-002757.jpg",
+   "image_kind": "photo",
+   "width": 1254,
+   "height": 1254
   },
   {
    "code": "PD-002758",
