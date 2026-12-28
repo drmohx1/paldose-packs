@@ -3180,18 +3180,17 @@
   {
    "code": "PD-000189",
    "name": "NUBEQA 300 MG TAB 112 FCT",
-   "flags": [
-    "low_resolution"
-   ],
+   "flags": [],
    "company": "Cezar",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-000189.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000189.jpg",
-   "width": 600,
-   "height": 600,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 1000,
+   "height": 763,
+   "image_kind": "manufacturer product image (amavita.ch product image, 2026-12-28)",
+   "market": "غير محدد",
+   "source": "amavita.ch product image"
   },
   {
    "code": "PD-000190",
@@ -7569,21 +7568,20 @@
   {
    "code": "PD-000457",
    "name": "REKOVELLE 72 MCG/2.16 ML 1 PREFILLED PEN",
-   "flags": [
-    "low_resolution"
-   ],
+   "flags": [],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/exact-match",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-000457.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000457.jpg",
-   "width": 600,
-   "height": 432,
-   "image_kind": "photo",
+   "width": 1500,
+   "height": 971,
+   "image_kind": "manufacturer product image (shop-apotheke.com product image, 2026-12-28)",
    "market": "غير محدد",
    "package_file": "PD-000457.jpg",
    "package_px": "600x600",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "shop-apotheke.com product image"
   },
   {
    "code": "PD-000458",
@@ -34801,7 +34799,6 @@
    "code": "PD-002103",
    "name": "YASMIN PLUS",
    "flags": [
-    "low_resolution",
     "other_market"
    ],
    "company": "Cezar",
@@ -34809,10 +34806,11 @@
    "group": "02-official-artwork",
    "file": "PD-002103.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002103.jpg",
-   "width": 368,
-   "height": 250,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 925,
+   "height": 932,
+   "image_kind": "manufacturer product image (turkopharma.com product image, 2026-12-28)",
+   "market": "غير محدد",
+   "source": "turkopharma.com product image"
   },
   {
    "code": "PD-002104",
