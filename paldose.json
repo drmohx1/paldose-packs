@@ -24,7 +24,8 @@
   "held_with_zero": "a held code may also carry a zero row from an earlier lane; the state here is held and zero_type names the zero",
   "generated": "none: every AI-generated render was removed on 20 Dec 2026 (Mohammed: real photographs only). A code with no photograph carries no image at all, and no render is shown in its place.",
   "counts": "with_image counts real pictures only: photograph + official_artwork. held, wrong_product, zero and generated are separate and are never inside with_image. total = with_image + generated + held + wrong_product + zero. The render queue is a subset of zero.",
-  "cezar_catalogue": "61 codes refreshed from the Cezar Health product catalogue (2026-12-28): 37 Cezar, 23 Jamieson, 1 Silicol, 2 SKY Health"
+  "cezar_catalogue": "61 codes refreshed from the Cezar Health product catalogue (2026-12-28): 37 Cezar, 23 Jamieson, 1 Silicol, 2 SKY Health",
+  "manufacturer_sites": "5 codes refreshed from the manufacturers own sites (SK Pharma, Celltrion) on 2026-12-28"
  },
  "items": [
   {
@@ -2741,17 +2742,18 @@
    "name": "REMSIMA 120 MG/ML SC 2 PFS",
    "flags": [],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/exact-match",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-000164.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000164.jpg",
-   "width": 1600,
-   "height": 1600,
-   "image_kind": "photo",
+   "width": 1128,
+   "height": 751,
+   "image_kind": "manufacturer product image (celltrion.com, 2026-12-28)",
    "market": "غير محدد",
    "package_file": "PD-000164.png",
    "package_px": "1031x681",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "celltrion.com"
   },
   {
    "code": "PD-000165",
@@ -28659,17 +28661,18 @@
     "other_market"
    ],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-001735.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001735.jpg",
-   "width": 1400,
-   "height": 929,
-   "image_kind": "physical_photo",
+   "width": 929,
+   "height": 775,
+   "image_kind": "manufacturer product image (celltrion.com, 2026-12-28)",
    "market": "غير محدد",
    "package_file": "PD-001735.jpg",
    "package_px": "1920x1592",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "celltrion.com"
   },
   {
    "code": "PD-001736",
@@ -29956,10 +29959,11 @@
    "group": "02-official-artwork",
    "file": "PD-001814.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001814.jpg",
-   "width": 1000,
-   "height": 750,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 981,
+   "height": 777,
+   "image_kind": "manufacturer product image (celltrion.com, 2026-12-28)",
+   "market": "غير محدد",
+   "source": "celltrion.com"
   },
   {
    "code": "PD-001815",
@@ -29968,17 +29972,18 @@
     "other_market"
    ],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-001815.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001815.jpg",
-   "width": 996,
-   "height": 744,
-   "image_kind": "physical_photo",
+   "width": 1082,
+   "height": 688,
+   "image_kind": "manufacturer product image (celltrion.com, 2026-12-28)",
    "market": "غير محدد",
    "package_file": "PD-001815.jpg",
    "package_px": "1200x800",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "celltrion.com"
   },
   {
    "code": "PD-001816",
@@ -33585,7 +33590,6 @@
    "code": "PD-002029",
    "name": "MEROPENEM/ANFARM 500 MG",
    "flags": [
-    "low_resolution",
     "count_differs",
     "strength_differs",
     "other_market"
@@ -33595,11 +33599,12 @@
    "group": "02-official-artwork",
    "file": "PD-002029.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002029.jpg",
-   "width": 500,
-   "height": 500,
-   "image_kind": "pack_shot",
+   "width": 800,
+   "height": 612,
+   "image_kind": "manufacturer product image (sk-pharma.com, 2026-12-28)",
    "market": "غير محدد",
-   "frame": "centred on white, same canvas, pack whole"
+   "frame": "centred on white, same canvas, pack whole",
+   "source": "sk-pharma.com"
   },
   {
    "code": "PD-002030",
