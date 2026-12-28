@@ -8,8 +8,8 @@
   "held": 23,
   "wrong_product": 0,
   "zero": 5,
-  "photograph": 1346,
-  "official_artwork": 1871,
+  "photograph": 1334,
+  "official_artwork": 1883,
   "unjudged": 0,
   "generated_render": 666,
   "with_generated_render": 666,
@@ -23,7 +23,9 @@
   "flags": "low_resolution = 250 to 600 px long edge; count_differs and strength_differs come from the warning on the row; other_market = the pack is from a market other than the record",
   "held_with_zero": "a held code may also carry a zero row from an earlier lane; the state here is held and zero_type names the zero",
   "generated": "none: every AI-generated render was removed on 20 Dec 2026 (Mohammed: real photographs only). A code with no photograph carries no image at all, and no render is shown in its place.",
-  "counts": "with_image counts real pictures only: photograph + official_artwork. held, wrong_product, zero and generated are separate and are never inside with_image. total = with_image + generated + held + wrong_product + zero. The render queue is a subset of zero."
+  "counts": "with_image counts real pictures only: photograph + official_artwork. held, wrong_product, zero and generated are separate and are never inside with_image. total = with_image + generated + held + wrong_product + zero. The render queue is a subset of zero.",
+  "cezar_catalogue": "61 codes refreshed from the Cezar Health product catalogue (2026-12-28): 37 Cezar, 23 Jamieson, 1 Silicol, 2 SKY Health",
+  "manufacturer_sites": "5 codes refreshed from the manufacturers own sites (SK Pharma, Celltrion) on 2026-12-28"
  },
  "items": [
   {
@@ -2740,17 +2742,18 @@
    "name": "REMSIMA 120 MG/ML SC 2 PFS",
    "flags": [],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/exact-match",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-000164.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000164.jpg",
-   "width": 1600,
-   "height": 1600,
-   "image_kind": "photo",
+   "width": 1128,
+   "height": 751,
+   "image_kind": "manufacturer product image (celltrion.com, 2026-12-28)",
    "market": "غير محدد",
    "package_file": "PD-000164.png",
    "package_px": "1031x681",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "celltrion.com"
   },
   {
    "code": "PD-000165",
@@ -3134,10 +3137,11 @@
    "group": "02-official-artwork",
    "file": "PD-000186.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000186.jpg",
-   "width": 500,
-   "height": 500,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 468,
+   "height": 408,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000187",
@@ -3150,12 +3154,13 @@
    "group": "02-official-artwork",
    "file": "PD-000187.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000187.jpg",
-   "width": 336,
-   "height": 336,
-   "image_kind": "photo",
+   "width": 416,
+   "height": 352,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
    "package_file": "PD-000187.webp",
-   "package_px": "336x336"
+   "package_px": "336x336",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000188",
@@ -3166,26 +3171,26 @@
    "group": "02-official-artwork",
    "file": "PD-000188.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000188.jpg",
-   "width": 1100,
-   "height": 1100,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 521,
+   "height": 418,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000189",
    "name": "NUBEQA 300 MG TAB 112 FCT",
-   "flags": [
-    "low_resolution"
-   ],
+   "flags": [],
    "company": "Cezar",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-000189.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000189.jpg",
-   "width": 600,
-   "height": 600,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 1000,
+   "height": 763,
+   "image_kind": "manufacturer product image (amavita.ch product image, 2026-12-28)",
+   "market": "غير محدد",
+   "source": "amavita.ch product image"
   },
   {
    "code": "PD-000190",
@@ -3196,10 +3201,11 @@
    "group": "02-official-artwork",
    "file": "PD-000190.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000190.jpg",
-   "width": 750,
-   "height": 750,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 680,
+   "height": 476,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000191",
@@ -3263,10 +3269,11 @@
    "group": "02-official-artwork",
    "file": "PD-000194.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000194.jpg",
-   "width": 800,
-   "height": 566,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 604,
+   "height": 497,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000195",
@@ -7554,10 +7561,11 @@
    "group": "02-official-artwork",
    "file": "PD-000455.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000455.jpg",
-   "width": 700,
-   "height": 700,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 778,
+   "height": 462,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000456",
@@ -7578,21 +7586,20 @@
   {
    "code": "PD-000457",
    "name": "REKOVELLE 72 MCG/2.16 ML 1 PREFILLED PEN",
-   "flags": [
-    "low_resolution"
-   ],
+   "flags": [],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/exact-match",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-000457.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000457.jpg",
-   "width": 600,
-   "height": 432,
-   "image_kind": "photo",
+   "width": 1500,
+   "height": 971,
+   "image_kind": "manufacturer product image (shop-apotheke.com product image, 2026-12-28)",
    "market": "غير محدد",
    "package_file": "PD-000457.jpg",
    "package_px": "600x600",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "shop-apotheke.com product image"
   },
   {
    "code": "PD-000458",
@@ -9674,11 +9681,12 @@
    "group": "02-official-artwork",
    "file": "PD-000586.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000586.jpg",
-   "width": 500,
-   "height": 500,
-   "image_kind": "photo",
+   "width": 382,
+   "height": 423,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
-   "frame": "centred on white, same canvas, pack whole"
+   "frame": "centred on white, same canvas, pack whole",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000587",
@@ -10085,10 +10093,11 @@
    "group": "02-official-artwork",
    "file": "PD-000611.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000611.jpg",
-   "width": 1600,
-   "height": 1600,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 580,
+   "height": 461,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000612",
@@ -10101,10 +10110,11 @@
    "group": "02-official-artwork",
    "file": "PD-000612.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000612.jpg",
-   "width": 1600,
-   "height": 1600,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 304,
+   "height": 458,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000613",
@@ -10117,10 +10127,11 @@
    "group": "02-official-artwork",
    "file": "PD-000613.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000613.jpg",
-   "width": 1600,
-   "height": 1600,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 351,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000614",
@@ -10149,10 +10160,11 @@
    "group": "02-official-artwork",
    "file": "PD-000615.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-000615.jpg",
-   "width": 474,
-   "height": 668,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 346,
+   "height": 496,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-000616",
@@ -11138,8 +11150,7 @@
    "name": "DICLOFEN 100 MG",
    "flags": [
     "strength_differs",
-    "form_differs",
-    "catalogue_quds"
+    "form_differs"
    ],
    "company": "Jerusalem Pharmaceuticals (JePharm)",
    "state": "photograph",
@@ -11148,11 +11159,10 @@
    "url": "https://drmohx1.github.io/paldose-packs/PD-000673.jpg",
    "group": "photograph",
    "file": "PD-000673.jpg",
-   "image_kind": "photo of the physical pack (catalogue page scan)",
+   "image_kind": "photo of the physical pack (store product photo)",
    "note": "caption moved inside the carton face 2026-12-25",
-   "width": 1000,
-   "height": 1000,
-   "caption": ""
+   "width": 299,
+   "height": 145
   },
   {
    "code": "PD-000674",
@@ -20472,13 +20482,14 @@
    "group": "02-official-artwork",
    "file": "PD-001239.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001239.jpg",
-   "width": 1600,
-   "height": 1600,
-   "image_kind": "pack_shot",
+   "width": 449,
+   "height": 391,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
    "package_file": "PD-001239.jpg",
    "package_px": "1281x1406",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001240",
@@ -22781,10 +22792,11 @@
    "group": "02-official-artwork",
    "file": "PD-001379.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001379.jpg",
-   "width": 907,
-   "height": 639,
-   "image_kind": "render",
-   "market": "غير محدد"
+   "width": 727,
+   "height": 398,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001380",
@@ -22795,10 +22807,11 @@
    "group": "02-official-artwork",
    "file": "PD-001380.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001380.jpg",
-   "width": 977,
-   "height": 854,
-   "image_kind": "render",
-   "market": "Germany"
+   "width": 578,
+   "height": 453,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "Germany",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001381",
@@ -28163,12 +28176,13 @@
    "group": "02-official-artwork",
    "file": "PD-001705.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001705.jpg",
-   "width": 336,
-   "height": 336,
-   "image_kind": "photo",
+   "width": 479,
+   "height": 481,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
    "package_file": "PD-001705.webp",
-   "package_px": "336x336"
+   "package_px": "336x336",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001706",
@@ -28666,17 +28680,18 @@
     "other_market"
    ],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-001735.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001735.jpg",
-   "width": 1400,
-   "height": 929,
-   "image_kind": "physical_photo",
+   "width": 929,
+   "height": 775,
+   "image_kind": "manufacturer product image (celltrion.com, 2026-12-28)",
    "market": "غير محدد",
    "package_file": "PD-001735.jpg",
    "package_px": "1920x1592",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "celltrion.com"
   },
   {
    "code": "PD-001736",
@@ -29487,10 +29502,11 @@
    "group": "02-official-artwork",
    "file": "PD-001786.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001786.jpg",
-   "width": 368,
-   "height": 250,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 502,
+   "height": 465,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001787",
@@ -29962,10 +29978,11 @@
    "group": "02-official-artwork",
    "file": "PD-001814.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001814.jpg",
-   "width": 1000,
-   "height": 750,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 981,
+   "height": 777,
+   "image_kind": "manufacturer product image (celltrion.com, 2026-12-28)",
+   "market": "غير محدد",
+   "source": "celltrion.com"
   },
   {
    "code": "PD-001815",
@@ -29974,17 +29991,18 @@
     "other_market"
    ],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-001815.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001815.jpg",
-   "width": 996,
-   "height": 744,
-   "image_kind": "physical_photo",
+   "width": 1082,
+   "height": 688,
+   "image_kind": "manufacturer product image (celltrion.com, 2026-12-28)",
    "market": "غير محدد",
    "package_file": "PD-001815.jpg",
    "package_px": "1200x800",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "celltrion.com"
   },
   {
    "code": "PD-001816",
@@ -29998,10 +30016,11 @@
    "group": "02-official-artwork",
    "file": "PD-001816.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001816.jpg",
-   "width": 1000,
-   "height": 806,
-   "image_kind": "render",
-   "market": "غير محدد"
+   "width": 516,
+   "height": 405,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001817",
@@ -30012,10 +30031,11 @@
    "group": "02-official-artwork",
    "file": "PD-001817.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001817.jpg",
-   "width": 965,
-   "height": 462,
-   "image_kind": "render",
-   "market": "غير محدد"
+   "width": 595,
+   "height": 474,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001818",
@@ -30284,17 +30304,19 @@
    "code": "PD-001834",
    "name": "MINIRIN 0.1 MG",
    "flags": [
-    "other_market"
+    "other_market",
+    "low_resolution"
    ],
    "company": "Cezar",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-001834.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001834.jpg",
-   "width": 1024,
-   "height": 1024,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 485,
+   "height": 465,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001835",
@@ -30337,17 +30359,19 @@
    "code": "PD-001837",
    "name": "PENTASA ENEMA 7 × 100 ML",
    "flags": [
-    "other_market"
+    "other_market",
+    "low_resolution"
    ],
    "company": "Cezar",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-001837.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001837.jpg",
-   "width": 648,
-   "height": 648,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 325,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001838",
@@ -30360,10 +30384,11 @@
    "group": "02-official-artwork",
    "file": "PD-001838.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001838.jpg",
-   "width": 1080,
-   "height": 1080,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 713,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001839",
@@ -30377,10 +30402,11 @@
    "group": "02-official-artwork",
    "file": "PD-001839.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001839.jpg",
-   "width": 600,
-   "height": 600,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 241,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001840",
@@ -30435,17 +30461,19 @@
    "code": "PD-001843",
    "name": "CORTIMENT 9 MG 30 PRTAB",
    "flags": [
-    "other_market"
+    "other_market",
+    "low_resolution"
    ],
    "company": "Cezar",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-001843.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-001843.jpg",
-   "width": 800,
-   "height": 800,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 496,
+   "height": 400,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-001844",
@@ -33584,7 +33612,6 @@
    "code": "PD-002029",
    "name": "MEROPENEM/ANFARM 500 MG",
    "flags": [
-    "low_resolution",
     "count_differs",
     "strength_differs",
     "other_market"
@@ -33594,11 +33621,12 @@
    "group": "02-official-artwork",
    "file": "PD-002029.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002029.jpg",
-   "width": 500,
-   "height": 500,
-   "image_kind": "pack_shot",
+   "width": 800,
+   "height": 612,
+   "image_kind": "manufacturer product image (sk-pharma.com, 2026-12-28)",
    "market": "غير محدد",
-   "frame": "centred on white, same canvas, pack whole"
+   "frame": "centred on white, same canvas, pack whole",
+   "source": "sk-pharma.com"
   },
   {
    "code": "PD-002030",
@@ -34729,10 +34757,11 @@
    "group": "02-official-artwork",
    "file": "PD-002099.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002099.jpg",
-   "width": 320,
-   "height": 365,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 223,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002100",
@@ -34746,10 +34775,11 @@
    "group": "02-official-artwork",
    "file": "PD-002100.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002100.jpg",
-   "width": 500,
-   "height": 500,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 722,
+   "height": 368,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002101",
@@ -34762,36 +34792,38 @@
    "group": "02-official-artwork",
    "file": "PD-002101.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002101.jpg",
-   "width": 1600,
-   "height": 1600,
-   "image_kind": "pack_shot",
+   "width": 656,
+   "height": 402,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
    "package_file": "PD-002101.jpg",
    "package_px": "800x800",
    "package_cropped": false,
-   "frame": "centred on white, same canvas, pack whole"
+   "frame": "centred on white, same canvas, pack whole",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002102",
    "name": "PICOSALAX",
    "flags": [
-    "other_market"
+    "other_market",
+    "low_resolution"
    ],
    "company": "Cezar",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-002102.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002102.jpg",
-   "width": 502,
-   "height": 975,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 253,
+   "height": 496,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002103",
    "name": "YASMIN PLUS",
    "flags": [
-    "low_resolution",
     "other_market"
    ],
    "company": "Cezar",
@@ -34799,27 +34831,29 @@
    "group": "02-official-artwork",
    "file": "PD-002103.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002103.jpg",
-   "width": 368,
-   "height": 250,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 925,
+   "height": 932,
+   "image_kind": "manufacturer product image (turkopharma.com product image, 2026-12-28)",
+   "market": "غير محدد",
+   "source": "turkopharma.com product image"
   },
   {
    "code": "PD-002104",
    "name": "MINIRIN MELT 120 MCG 30 TAB",
    "flags": [],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/exact-match",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-002104.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002104.jpg",
-   "width": 600,
-   "height": 420,
-   "image_kind": "photo",
+   "width": 735,
+   "height": 375,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
    "package_file": "PD-002104.jpg",
    "package_px": "600x600",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002105",
@@ -34850,17 +34884,18 @@
     "other_market"
    ],
    "company": "Cezar",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-002106.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002106.jpg",
-   "width": 425,
-   "height": 340,
-   "image_kind": "photo",
+   "width": 775,
+   "height": 348,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
    "package_file": "PD-002106.png",
    "package_px": "500x500",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002107",
@@ -34875,10 +34910,11 @@
    "group": "02-official-artwork",
    "file": "PD-002107.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002107.jpg",
-   "width": 1400,
-   "height": 1400,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 642,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002108",
@@ -34889,10 +34925,11 @@
    "group": "02-official-artwork",
    "file": "PD-002108.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002108.jpg",
-   "width": 900,
-   "height": 900,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 721,
+   "height": 331,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002109",
@@ -34905,10 +34942,11 @@
    "group": "02-official-artwork",
    "file": "PD-002109.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002109.jpg",
-   "width": 1200,
-   "height": 676,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 739,
+   "height": 367,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002110",
@@ -34922,10 +34960,11 @@
    "group": "02-official-artwork",
    "file": "PD-002110.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002110.jpg",
-   "width": 500,
-   "height": 500,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 268,
+   "height": 496,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002111",
@@ -34938,10 +34977,11 @@
    "group": "02-official-artwork",
    "file": "PD-002111.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002111.jpg",
-   "width": 800,
-   "height": 800,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 593,
+   "height": 494,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002112",
@@ -37918,10 +37958,11 @@
    "group": "02-official-artwork",
    "file": "PD-002289.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-002289.jpg",
-   "width": 800,
-   "height": 800,
-   "image_kind": "pack_shot",
-   "market": "غير محدد"
+   "width": 525,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-002290",
@@ -49835,16 +49876,19 @@
   {
    "code": "PD-003024",
    "name": "SILICOLGEL",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Silicol GmbH",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003024.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003024.jpg",
-   "width": 832,
-   "height": 1072,
-   "image_kind": "render",
-   "market": "غير محدد"
+   "width": 434,
+   "height": 493,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003025",
@@ -55112,31 +55156,33 @@
    "code": "PD-003363",
    "name": "SKY HEALTH KIDDIES KUFIX SYRUP",
    "flags": [
-    "generated"
+    "low_resolution"
    ],
    "company": "S.I.I.T. S.r.l.",
-   "state": "generated",
-   "zero_type": "no_photo_published",
-   "reason": "Kiddies Kufix results returned the Sky Vit multivitamin bottle, not the Kufix syrup | rule: brand-strength-form | also reported by another lane: wrong_product: no pack found after the Egyptian drug database was queried twice, once by brand and once by ingredient, and after the two full Palestinian shop catalogues and the maker catalogues were checked; earlier lane found: Kiddies Kufix results returned the Sky Vit multivitamin bottle, not the Kufix syrup | rule: brand-strength-form | channels searched: drugs.hostattic.com (brand and ingredient queries), urpharmacy.ps 5109-item catalogue, palpharm.ps 1349-item catalogue, nphco.com, supherb.com, jepharm.ps, alison-pharma.com, bpc.ps | maker: S.I.I.T. S.r.l. | one of the routes looked at is drugs.hostattic.com, a host known to serve wrong images, so this row reads as looked-with-one-unreliable-route, not as a firm negative",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-003363.jpg",
-   "group": "generated",
-   "file": "generated/PD-003363.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "state": "official_artwork",
+   "url": "https://drmohx1.github.io/paldose-packs/PD-003363.jpg",
+   "group": "02-official-artwork",
+   "file": "PD-003363.jpg",
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "width": 261,
+   "height": 486,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003364",
    "name": "SKY HEALTH KUFIX SYRUP",
    "flags": [
-    "generated"
+    "low_resolution"
    ],
    "company": "S.I.I.T. S.r.l.",
-   "state": "generated",
-   "zero_type": "no_photo_published",
-   "reason": "Kufix syrup results returned the Coufix syrup box, a different product from another manufacturer | rule: other-manufacturer | also reported by another lane: other_maker: no pack found after the Egyptian drug database was queried twice, once by brand and once by ingredient, and after the two full Palestinian shop catalogues and the maker catalogues were checked; earlier lane found: Kufix syrup results returned the Coufix syrup box, a different product from another manufacturer | rule: other-manufacturer | channels searched: drugs.hostattic.com (brand and ingredient queries), urpharmacy.ps 5109-item catalogue, palpharm.ps 1349-item catalogue, nphco.com, supherb.com, jepharm.ps, alison-pharma.com, bpc.ps | one of the routes looked at is drugs.hostattic.com, a host known to serve wrong images, so this row reads as looked-with-one-unreliable-route, not as a firm negative",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-003364.jpg",
-   "group": "generated",
-   "file": "generated/PD-003364.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "state": "official_artwork",
+   "url": "https://drmohx1.github.io/paldose-packs/PD-003364.jpg",
+   "group": "02-official-artwork",
+   "file": "PD-003364.jpg",
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "width": 261,
+   "height": 479,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003365",
@@ -55580,17 +55626,19 @@
    "name": "JAMIESON B12 1200 MCG TIMED RELEASE TABLET",
    "flags": [
     "count_differs",
-    "strength_differs"
+    "strength_differs",
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003393.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003393.jpg",
-   "width": 799,
-   "height": 1400,
-   "image_kind": "render",
-   "market": "Canada"
+   "width": 301,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "Canada",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003394",
@@ -55630,14 +55678,15 @@
     "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-003396.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003396.jpg",
-   "width": 310,
-   "height": 582,
-   "image_kind": "physical_photo",
-   "market": "Canada"
+   "width": 292,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "Canada",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003397",
@@ -55893,21 +55942,22 @@
    "code": "PD-003412",
    "name": "JAMIESON B12 ULTRA 2000 MCG TABLET",
    "flags": [
-    "watermarked"
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
+   "state": "official_artwork",
    "market": "Israel",
    "watermarked": true,
    "watermark_note": "Jamieson B12 Ultra 2000 mcg: jamiesonvitamins.com 2400x2400 shots are B12 1000 mcg / 100 or 150 count, a different strength and count. No 2000 mcg Ultra pack image found.",
    "watermark_state": "no image exists anywhere you can reach",
-   "group": "01-real-photos",
+   "group": "02-official-artwork",
    "file": "PD-003412.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003412.jpg",
-   "width": 1280,
-   "height": 1569,
-   "image_kind": "photograph",
-   "warning": "image is tiled with the PalPharm store watermark across the pack; published with the watermarked flag per Mohammed 17 Dec rule"
+   "width": 295,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "warning": "image is tiled with the PalPharm store watermark across the pack; published with the watermarked flag per Mohammed 17 Dec rule",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003413",
@@ -55943,17 +55993,19 @@
    "code": "PD-003415",
    "name": "JAMIESON IRON+ PLUS CAPSULE",
    "flags": [
-    "other_market"
+    "other_market",
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003415.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003415.jpg",
-   "width": 1400,
-   "height": 1400,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 310,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003416",
@@ -55990,19 +56042,22 @@
   {
    "code": "PD-003418",
    "name": "JAMIESON VITACARE 24 CAPLET",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Jamieson Laboratories Ltd.",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003418.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003418.jpg",
-   "width": 1254,
-   "height": 1254,
-   "image_kind": "official artwork",
+   "width": 285,
+   "height": 464,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "Israel",
    "package_kind": "photo",
    "package_file": "PD-003418.jpg",
-   "package_px": "1280x1569"
+   "package_px": "1280x1569",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003419",
@@ -56024,17 +56079,19 @@
    "code": "PD-003420",
    "name": "JAMIESON OMEGA-3 SELECT MINI",
    "flags": [
-    "other_market"
+    "other_market",
+    "low_resolution"
    ],
    "company": "International Nutrient Technologies Limited",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003420.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003420.jpg",
-   "width": 1400,
-   "height": 1400,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 300,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003421",
@@ -56049,10 +56106,11 @@
    "group": "02-official-artwork",
    "file": "PD-003421.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003421.jpg",
-   "width": 304,
-   "height": 561,
-   "image_kind": "render",
-   "market": "Israel"
+   "width": 296,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "Israel",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003422",
@@ -56251,16 +56309,17 @@
    "code": "PD-003434",
    "name": "JAMIESON COMBICAL CAPLET",
    "flags": [
-    "generated"
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "generated",
-   "zero_type": "no_photo_published",
-   "reason": "Jamieson Calcium 650 + D3 pack, record is Combical caplet | rule: brand-strength-form | also reported by another lane: wrong_product: no pack found after the Egyptian drug database was queried twice, once by brand and once by ingredient, and after the two full Palestinian shop catalogues and the maker catalogues were checked; earlier lane found: Jamieson Calcium 650 + D3 pack, record is Combical caplet | rule: brand-strength-form | channels searched: drugs.hostattic.com (brand and ingredient queries), urpharmacy.ps 5109-item catalogue, palpharm.ps 1349-item catalogue, nphco.com, supherb.com, jepharm.ps, alison-pharma.com, bpc.ps | maker: Jamieson Laboratories Ltd. | one of the routes looked at is drugs.hostattic.com, a host known to serve wrong images, so this row reads as looked-with-one-unreliable-route, not as a firm negative",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-003434.jpg",
-   "group": "generated",
-   "file": "generated/PD-003434.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "state": "official_artwork",
+   "url": "https://drmohx1.github.io/paldose-packs/PD-003434.jpg",
+   "group": "02-official-artwork",
+   "file": "PD-003434.jpg",
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "width": 301,
+   "height": 500,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003435",
@@ -56328,17 +56387,19 @@
    "name": "JAMIESON TIMED RELEASE ULTRA STRENGTH B-100 COMPLEX CAPLET",
    "flags": [
     "count_differs",
-    "strength_differs"
+    "strength_differs",
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003439.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003439.jpg",
-   "width": 550,
-   "height": 1078,
-   "image_kind": "render",
-   "market": "Israel"
+   "width": 286,
+   "height": 486,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "Israel",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003440",
@@ -56454,19 +56515,22 @@
   {
    "code": "PD-003447",
    "name": "JAMIESON BIOTIN 1000 MCG TABLET",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-003447.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003447.jpg",
-   "width": 669,
-   "height": 1152,
-   "image_kind": "physical_photo",
+   "width": 278,
+   "height": 495,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
    "package_file": "PD-003447.jpg",
    "package_px": "697x1200",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003448",
@@ -56738,19 +56802,22 @@
   {
    "code": "PD-003466",
    "name": "JAMIESON MULTI 100% COMPLETE WOMEN CAPLET",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-003466.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003466.jpg",
-   "width": 720,
-   "height": 1020,
-   "image_kind": "physical_photo",
+   "width": 305,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "غير محدد",
    "package_file": "PD-003466.jpg",
    "package_px": "1200x1200",
-   "package_cropped": false
+   "package_cropped": false,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003467",
@@ -56830,10 +56897,11 @@
    "group": "02-official-artwork",
    "file": "PD-003471.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003471.jpg",
-   "width": 314,
-   "height": 550,
-   "image_kind": "render",
-   "market": "Canada"
+   "width": 297,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "Canada",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003472",
@@ -59917,16 +59985,19 @@
   {
    "code": "PD-003671",
    "name": "JAMIESON CURCUMIN TURMERIC 550 MG CAPSULE",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-003671.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003671.jpg",
-   "width": 694,
-   "height": 1200,
-   "image_kind": "physical_photo",
-   "market": "Canada"
+   "width": 294,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "Canada",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003672",
@@ -60298,16 +60369,19 @@
   {
    "code": "PD-003695",
    "name": "JAMIESON COLLAGEN AR CAPLET",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Jamieson Laboratories Ltd.",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003695.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003695.jpg",
-   "width": 689,
-   "height": 1400,
-   "image_kind": "render",
-   "market": "غير محدد"
+   "width": 266,
+   "height": 490,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003696",
@@ -60426,17 +60500,19 @@
    "name": "JAMIESON FOLIC ACID 1000 MCG TABLET",
    "flags": [
     "strength_differs",
-    "other_market"
+    "other_market",
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003703.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003703.jpg",
-   "width": 1400,
-   "height": 1400,
-   "image_kind": "photo",
-   "market": "غير محدد"
+   "width": 303,
+   "height": 494,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003704",
@@ -60513,47 +60589,53 @@
    "code": "PD-003709",
    "name": "EEZE CAPLET",
    "flags": [
-    "generated"
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "generated",
-   "zero_type": "placeholder_image",
-   "reason": "Jamieson logo only, no pack | rule: no-image | channels searched: hits were Cold-Eeze lozenge cartons; no Eezecaplet pack | maker: Jamieson Laboratories Ltd.",
-   "url": "https://drmohx1.github.io/paldose-packs/generated/PD-003709.jpg",
-   "group": "generated",
-   "file": "generated/PD-003709.jpg",
-   "image_kind": "generated (AI render, not a photograph of the pack)"
+   "state": "official_artwork",
+   "url": "https://drmohx1.github.io/paldose-packs/PD-003709.jpg",
+   "group": "02-official-artwork",
+   "file": "PD-003709.jpg",
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "width": 508,
+   "height": 500,
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003710",
    "name": "JAMIESON MEGA CAL CALCIUM + D3",
    "flags": [
     "count_differs",
-    "strength_differs"
+    "strength_differs",
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-003710.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003710.jpg",
-   "width": 748,
-   "height": 1400,
-   "image_kind": "render",
-   "market": "غير محدد"
+   "width": 300,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003711",
    "name": "JAMIESON MILK THISTLE CAPLET",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-003711.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003711.jpg",
-   "width": 678,
-   "height": 1200,
-   "image_kind": "physical_photo",
-   "market": "غير محدد"
+   "width": 292,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003712",
@@ -60695,17 +60777,19 @@
    "name": "JAMIESON GINKGO BILOBA",
    "flags": [
     "count_differs",
-    "strength_differs"
+    "strength_differs",
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
-   "group": "01-real-photos/other-market-artwork",
+   "state": "official_artwork",
+   "group": "02-official-artwork",
    "file": "PD-003721.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003721.jpg",
-   "width": 748,
-   "height": 1400,
-   "image_kind": "render",
-   "market": "غير محدد"
+   "width": 300,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "غير محدد",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003722",
@@ -60816,17 +60900,18 @@
   {
    "code": "PD-003729",
    "name": "OMEGA-3 COMPLEX CAPSULE",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
-   "reason": "placeholder image: pharmjordan serves one Unsplash stock photo on every product page; no pack photo exists",
+   "state": "official_artwork",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003729.jpg",
-   "zero_type": "",
-   "group": "01-real-photos/exact-match",
+   "group": "02-official-artwork",
    "file": "PD-003729.jpg",
-   "width": 844,
-   "height": 844,
-   "image_kind": "photo"
+   "width": 380,
+   "height": 485,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003730",
@@ -60922,17 +61007,20 @@
   {
    "code": "PD-003736",
    "name": "ZINC ULTRA STRENGTH 50 MG TIMED RELEASE TABLET",
-   "flags": [],
+   "flags": [
+    "low_resolution"
+   ],
    "company": "Jamieson Laboratories Ltd.",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003736.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003736.jpg",
-   "width": 1600,
-   "height": 1600,
-   "image_kind": "render",
+   "width": 280,
+   "height": 498,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
    "market": "Israel",
-   "frame": "centred on white, same canvas, pack whole"
+   "frame": "centred on white, same canvas, pack whole",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003737",
@@ -62096,21 +62184,22 @@
    "flags": [
     "count_differs",
     "strength_differs",
-    "watermarked"
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
-   "state": "photograph",
+   "state": "official_artwork",
    "market": "Israel",
    "watermarked": true,
    "watermark_note": "Jamieson Folic Plus: only Jamieson Folic Acid 1,000 mcg images (2400x2400 and others). Folic Plus is a different product; nothing for it.",
    "watermark_state": "no image exists anywhere you can reach",
-   "group": "01-real-photos",
+   "group": "02-official-artwork",
    "file": "PD-003811.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003811.jpg",
-   "width": 1280,
-   "height": 1569,
-   "image_kind": "photograph",
-   "warning": "image is tiled with the PalPharm store watermark across the pack; published with the watermarked flag per Mohammed 17 Dec rule"
+   "width": 300,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "warning": "image is tiled with the PalPharm store watermark across the pack; published with the watermarked flag per Mohammed 17 Dec rule",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003812",
@@ -62374,17 +62463,19 @@
    "name": "JAMIESON E 400 IU CAPSULE",
    "flags": [
     "count_differs",
-    "strength_differs"
+    "strength_differs",
+    "low_resolution"
    ],
    "company": "Jamieson Laboratories Ltd.",
    "state": "official_artwork",
    "group": "02-official-artwork",
    "file": "PD-003829.jpg",
    "url": "https://drmohx1.github.io/paldose-packs/PD-003829.jpg",
-   "width": 355,
-   "height": 621,
-   "image_kind": "render",
-   "market": "Canada"
+   "width": 506,
+   "height": 500,
+   "image_kind": "official product image supplied by the distributor (Cezar Health catalogue, Dec 28 2026)",
+   "market": "Canada",
+   "source": "Cezar Health catalogue"
   },
   {
    "code": "PD-003830",
